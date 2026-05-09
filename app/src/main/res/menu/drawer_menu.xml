@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_movies"
+            android:icon="@android:drawable/ic_menu_gallery"
+            android:title="הסרטים שלי" />
+        <item
+            android:id="@+id/nav_notes"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="הפתקים שלי" />
+        <item
+            android:id="@+id/nav_online"
+            android:icon="@android:drawable/ic_menu_share"
+            android:title="אונליין (Go Online)" />
+    </group>
+</menu>
